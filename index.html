@@ -838,6 +838,16 @@
                 z-index: 1;
             }
 
+            .product-screenshot img {
+                position: absolute;
+                inset: 35px 0 0;
+                width: 100%;
+                height: calc(100% - 35px);
+                object-fit: cover;
+                object-position: top left;
+                display: block;
+            }
+
             .window-dots {
                 position: absolute;
                 top: 13px;
@@ -1605,7 +1615,7 @@
                     <button type="button" class="tab-btn active" role="tab" id="tab-gallery"
                         aria-selected="true" aria-controls="gallery" data-tab="gallery">Интерфейс системы</button>
                     <button type="button" class="tab-btn" role="tab" id="tab-b2b" aria-selected="false"
-                        aria-controls="b2b" data-tab="b2b">Развёртывание</button>
+                        aria-controls="b2b" data-tab="b2b">Варианты продажи</button>
                 </div>
 
                 <div id="gallery" class="tab-panel active" role="tabpanel" aria-labelledby="tab-gallery">
@@ -1702,9 +1712,68 @@
         <section id="products" class="products-bg">
             <div class="container">
                 <h2 class="section-title">Наши продукты</h2>
-                <p class="section-lead">Специализированное ПО для смет и документов на объектах ГРС и для
-                    прослеживаемости продукции.</p>
+                <p class="section-lead">Тендерная площадка на логистические услуги, решения для смет и документов на
+                    объектах ГРС и система цифровой паспортизации изделий.</p>
                 <div class="product-list">
+                    <div class="product-item" id="product-logistics">
+                        <div>
+                            <div class="product-header">
+                                <div class="product-icon red" aria-hidden="true">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="white"
+                                        stroke-width="2">
+                                        <rect x="1" y="3" width="15" height="13" rx="2" />
+                                        <path d="M16 8h4l3 3v5h-7V8z" />
+                                        <circle cx="5.5" cy="18.5" r="2.5" />
+                                        <circle cx="18.5" cy="18.5" r="2.5" />
+                                    </svg>
+                                </div>
+                                <h3>Тендер.Логистика</h3>
+                            </div>
+                            <p class="product-desc">Тендерная площадка на логистические услуги: закупка авто- и
+                                железнодорожных перевозок с гибкой ролевой моделью, согласованием и контролем процедур.
+                            </p>
+
+                            <ul class="feature-list">
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Тендеры, заявки перевозчиков и переторжка</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>Гибкая ролевая модель под оргструктуру предприятия</span>
+                                </li>
+                                <li>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                                        aria-hidden="true">
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                    <span>SaaS или On-Premise, аудит и контроль процедур</span>
+                                </li>
+                            </ul>
+                            <div class="product-actions">
+                                <a href="#logistics" class="btn btn-sm">Подробнее о платформе</a>
+                            </div>
+                        </div>
+
+                        <div class="product-screenshot" aria-hidden="true">
+                            <div class="window-dots">
+                                <div class="window-dot"></div>
+                                <div class="window-dot"></div>
+                                <div class="window-dot"></div>
+                            </div>
+                            <img src="images/logistics-tenders.png" width="1024" height="514" alt="">
+                        </div>
+                    </div>
+
                     <div class="product-item" id="product-grs">
                         <div>
                             <div class="product-header">
